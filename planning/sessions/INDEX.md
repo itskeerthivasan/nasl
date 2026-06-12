@@ -1,0 +1,68 @@
+# NASL — Sessions Index
+
+**Project:** Natarajan Abroad Studies Limited — Website  
+**Format:** One file per session → `S00X-YYYY-MM-DD.md`
+
+---
+
+## Session Overview
+
+| ID | Date | Type | Status | Sprint | Key Output |
+|---|---|---|---|---|---|
+| [S001](S001-2026-06-12.md) | 12 Jun 2026 | Planning & Docs | ✅ Closed | S0 | Full planning hub — all docs, git init |
+| [S002](S002-TBD.md) | TBD | Development | 🔜 Next | S1 | App scaffold, global layout, Vercel preview |
+| [S003](S003-TBD.md) | TBD | Development | 🔜 Queued | S1–S2 | Home + Study in NZ pages |
+
+---
+
+## How to Use
+
+- **Starting a session:** Open the latest `🔜 Next` file, set status to `🟡 In Progress`, fill goals.
+- **During session:** Tick off completed items as you go.
+- **Closing a session:** Set status to `✅ Closed`, fill final state, set next session goals, commit.
+- **New session file:** Copy `TEMPLATE.md` → rename to `S00X-YYYY-MM-DD.md` → add row above.
+
+---
+
+## Session Template
+
+```
+---
+id: S00X
+date: YYYY-MM-DD
+type: Planning / Development / QA / Client Review
+sprint: S0 / S1 / S2 / S3 / S4 / S5
+status: 🔜 Next / 🟡 In Progress / ✅ Closed
+---
+
+# Session S00X — DD Mon YYYY
+
+**Type:** ...  
+**Sprint:** Sprint X  
+**Duration:** X hours  
+**Attendees:** Keerthivasan · Claude
+
+---
+
+## Goals
+- [ ] ...
+
+## Completed
+- ✅ ...
+
+## Decisions Made
+| Decision | Reason |
+|---|---|
+| ... | ... |
+
+## Blockers / Pending from Client
+- ...
+
+## Final State
+| Item | State |
+|---|---|
+| ... | ... |
+
+## Next Session Goals
+- [ ] ...
+```
