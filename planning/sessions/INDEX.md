@@ -10,7 +10,7 @@
 | ID | Date | Type | Status | Sprint | Key Output |
 |---|---|---|---|---|---|
 | [S001](S001-2026-06-12.md) | 12 Jun 2026 | Planning & Docs | ✅ Closed | S0 | Full planning hub — all docs, git init |
-| [S002](S002-TBD.md) | TBD | Development | 🔜 Next | S1 | App scaffold, global layout, Vercel preview |
+| [S002](S002-2026-06-12.md) | 12 Jun 2026 | Development | ✅ Closed | S1 | Next.js 16 + Payload CMS admin working, DB connected, Tailwind v4 |
 | [S003](S003-TBD.md) | TBD | Development | 🔜 Queued | S1–S2 | Home + Study in NZ pages |
 
 ---
