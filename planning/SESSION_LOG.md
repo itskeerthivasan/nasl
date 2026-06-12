@@ -36,8 +36,9 @@
 ---
 
 ## Session S001 — 12 June 2026
-**Status:** ✅ Completed  
+**Status:** ✅ Completed & Closed  
 **Type:** Planning & Documentation  
+**Duration:** ~3 hours  
 **Attendees:** Keerthivasan (PM) · Claude (AI Assistant)
 
 ### Goals
@@ -110,14 +111,26 @@
 | 9 | Google + JD rating scores |
 | 10 | Testimonial content (student quotes + photos) |
 
-### Next Session Goals
-- [ ] Generate hero images (5 pages) using Kling AI / DALL-E
-- [ ] Generate Boy + Girl avatar WebM files
-- [ ] Git init + create GitHub repo
-- [ ] Scaffold Next.js 15 + Payload CMS project
-- [ ] Set up Supabase database
-- [ ] Configure Tailwind with brand colours
-- [ ] Start Sprint 1
+### Session S001 — Final State
+| Item | State |
+|---|---|
+| Git repo | ✅ Initialised — `master` + `develop` branches |
+| Initial commit | ✅ `29bbf91` — Sprint 0 complete |
+| `docs/` duplicate | ✅ Removed — `planning/` is single source of truth |
+| `app/` folder | ✅ Created — empty, ready for Next.js scaffold |
+| `CLAUDE.md` | ✅ Created at root |
+| Sprint 0 | ✅ Complete |
+| Sprint 1 | 🔜 Ready to start next session |
+
+### Next Session Goals (S002)
+- [ ] Generate hero images (5 pages) using Kling AI / DALL-E 3
+- [ ] Generate Boy + Girl avatar WebM files (Kling → Unscreen → FFmpeg)
+- [ ] Create GitHub remote repo and push
+- [ ] Scaffold Next.js 15 + Payload CMS inside `app/`
+- [ ] Set up Supabase PostgreSQL
+- [ ] Configure Tailwind with brand colours and fonts
+- [ ] Build global layout: Header + Footer + WhatsApp float
+- [ ] Deploy to Vercel preview URL
 
 ---
 
