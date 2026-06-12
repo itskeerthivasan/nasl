@@ -8,6 +8,16 @@
   --color-orange-dark: #ea6c0b;
   --color-orange-light: #fb923c;
 
+  --color-whatsapp: #25D366;
+  --color-green: #16A34A;
+  --color-teal: #0891B2;
+  --color-near-black: #111827;
+  --color-dark-grey: #374151;
+  --color-mid-grey: #9CA3AF;
+  --color-border: #E5E7EB;
+  --color-surface-light: #F9FAFB;
+  --color-surface-blue: #EFF6FF;
+
   --font-poppins: var(--font-poppins), sans-serif;
   --font-inter: var(--font-inter), sans-serif;
 
@@ -28,3 +38,23 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-poppins), sans-serif;
 }
+
+@keyframes wa-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+  70%  { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+
+@keyframes float-medium {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-7px); }
+}
+
+.animate-wa-pulse   { animation: wa-pulse     2s ease-out infinite; }
+.animate-float-slow { animation: float-slow   5s ease-in-out infinite; }
+.animate-float-med  { animation: float-medium 4s ease-in-out 1.5s infinite; }

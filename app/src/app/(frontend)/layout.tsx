@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { Poppins, Inter } from 'next/font/google'
 import '../globals.css'
+import { Header } from '@/components/layout/Header'
+import { Footer } from '@/components/layout/Footer'
+import { WhatsAppFloat } from '@/components/layout/WhatsAppFloat'
 
 const poppins = Poppins({
   variable: '--font-poppins',
@@ -24,7 +27,12 @@ export const metadata: Metadata = {
 export default function FrontendLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${poppins.variable} ${inter.variable}`}>
-      <body className="min-h-screen font-inter antialiased">{children}</body>
+      <body className="min-h-screen font-inter antialiased">
+        <Header />
+        <main id="main">{children}</main>
+        <Footer />
+        <WhatsAppFloat />
+      </body>
     </html>
   )
 }
