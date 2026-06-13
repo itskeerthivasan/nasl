@@ -43,6 +43,7 @@ export function PageHero({
             alt={title}
             fill
             priority
+            sizes="100vw"
             className="object-cover opacity-25 mix-blend-overlay"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-[#0a1d40]/10 via-[#0a1d40]/60 to-[#0a1d40]" />

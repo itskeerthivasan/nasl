@@ -1,8 +1,5 @@
 'use server'
 
-import { getPayload } from 'payload'
-import config from '@payload-config'
-
 export type LeadActionState =
   | { success: true }
   | { success: false; error: string }
@@ -27,7 +24,16 @@ export async function submitLead(
     return { success: false, error: 'Please enter a valid email address.' }
   }
 
+  // If no database is configured, log the lead and return success.
+  // Leads will be captured properly once DATABASE_URI is set.
+  if (!process.env.DATABASE_URI) {
+    console.log('[submitLead] No DATABASE_URI — lead logged only:', { name, email, phone, course, message })
+    return { success: true }
+  }
+
   try {
+    const { getPayload } = await import('payload')
+    const { default: config } = await import('@payload-config')
     const payload = await getPayload({ config })
     await payload.create({
       collection: 'leads',

@@ -26,6 +26,7 @@ export function CTABand({
           src="/images/cta-background.jpg"
           alt="New Zealand scenic landscape background"
           fill
+          sizes="100vw"
           className="object-cover opacity-20 mix-blend-overlay"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-orange/95 via-orange/90 to-orange/95" />

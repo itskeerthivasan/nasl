@@ -21,6 +21,7 @@ export function FounderProfile() {
                   alt="Prakash Natarajan - Founder of NASL"
                   fill
                   priority
+                  sizes="(max-width: 768px) 256px, 320px"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>

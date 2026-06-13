@@ -24,6 +24,7 @@ export function HeroSection() {
           alt="Indian Students studying in New Zealand campus"
           fill
           priority
+          sizes="100vw"
           className="object-cover opacity-20 mix-blend-overlay"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0a1d40]/20 via-[#0a1d40]/75 to-[#0a1d40]" />
