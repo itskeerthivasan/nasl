@@ -1,11 +1,15 @@
 import { PageHero } from '@/components/layout/PageHero'
 import { CTABand } from '@/components/layout/CTABand'
+import { BenefitsCards } from '@/components/why-nz/BenefitsCards'
+import { WorkRightsSection } from '@/components/why-nz/WorkRightsSection'
+import { PRPathway } from '@/components/why-nz/PRPathway'
+import { ComparisonTable } from '@/components/why-nz/ComparisonTable'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Why New Zealand | Natarajan Abroad Studies',
+  title: 'Why Study in New Zealand — Work Rights, PR & Lifestyle | NASL',
   description:
-    'Work rights, PR pathways, world-class universities, and quality of life — discover why New Zealand is the smart choice for Indian students.',
+    'Discover why New Zealand is the smart choice for Indian students — 3-year post-study work visa, spouse open work permit, clear PR pathway, and an outstanding lifestyle.',
 }
 
 export default function WhyNZPage() {
@@ -15,14 +19,17 @@ export default function WhyNZPage() {
         title="Why New Zealand?"
         breadcrumbs={[{ label: 'Why New Zealand' }]}
       />
-      <section className="mx-auto max-w-6xl px-4 py-20 text-center md:px-6 lg:px-8">
-        <p className="text-dark-grey">Full page coming soon — Sprint 2.</p>
-      </section>
+      <BenefitsCards />
+      <WorkRightsSection />
+      <PRPathway />
+      <ComparisonTable />
       <CTABand
-        heading="New Zealand could be your future."
-        subtext="Let Prakash show you why it's worth it."
+        heading="Is New Zealand the Right Move for You?"
+        subtext="Talk to Prakash for an honest assessment — no pressure, no commission."
         primaryLabel="Get Free Advice"
         primaryHref="/contact"
+        secondaryLabel="Chat on WhatsApp"
+        secondaryHref="https://wa.me/64000000000"
       />
     </>
   )
