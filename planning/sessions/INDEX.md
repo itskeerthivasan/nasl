@@ -13,6 +13,7 @@
 | [S002](S002-2026-06-12.md) | 12 Jun 2026 | Development | ✅ Closed | S1 | Next.js 16 + Payload CMS admin working, DB connected, Tailwind v4 |
 | [S003](S003-2026-06-12.md) | 12 Jun 2026 | Development | ✅ Closed | S1 | Header, Footer, WhatsApp float, PageHero, CTABand — global layout done |
 | [S004](S004-2026-06-13.md) | 13 Jun 2026 | Development | ✅ Closed | S1–S2 | Home page all sections + 4 stub inner pages |
+| [S005](S005-2026-06-13.md) | 13 Jun 2026 | Development | ✅ Closed | S2 | Study in NZ full page — NZQF, course levels, fees table, admission process |
 
 ---
 

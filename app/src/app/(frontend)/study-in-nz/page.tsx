@@ -1,11 +1,15 @@
 import { PageHero } from '@/components/layout/PageHero'
 import { CTABand } from '@/components/layout/CTABand'
+import { NZQFSection } from '@/components/study-in-nz/NZQFSection'
+import { CourseLevelsTable } from '@/components/study-in-nz/CourseLevelsTable'
+import { CoursesFeesTable } from '@/components/study-in-nz/CoursesFeesTable'
+import { AdmissionProcessFull } from '@/components/study-in-nz/AdmissionProcessFull'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Study in New Zealand | Natarajan Abroad Studies',
+  title: 'Study in New Zealand — Courses, Fees & Admission | NASL',
   description:
-    'Discover New Zealand university courses, fees, NZQF levels, and the step-by-step admission process. NASL guides you from application to visa.',
+    'Explore courses, fees, NZQF levels, and the step-by-step admission process for studying in New Zealand. NASL guides Indian students from application to visa.',
 }
 
 export default function StudyInNZPage() {
@@ -15,13 +19,14 @@ export default function StudyInNZPage() {
         title="Study in New Zealand"
         breadcrumbs={[{ label: 'Study in NZ' }]}
       />
-      <section className="mx-auto max-w-6xl px-4 py-20 text-center md:px-6 lg:px-8">
-        <p className="text-dark-grey">Full page coming soon — Sprint 2.</p>
-      </section>
+      <NZQFSection />
+      <CourseLevelsTable />
+      <CoursesFeesTable />
+      <AdmissionProcessFull />
       <CTABand
-        heading="Ready to study in New Zealand?"
-        subtext="Talk to Prakash for honest, personalised guidance."
-        primaryLabel="Contact Us"
+        heading="Ready to Start Your Application?"
+        subtext="Prakash will guide you from course selection to your student visa — one step at a time."
+        primaryLabel="Contact Us Today"
         primaryHref="/contact"
         secondaryLabel="Chat on WhatsApp"
         secondaryHref="https://wa.me/64000000000"
