@@ -59,6 +59,7 @@ export function StudentLifeGrid() {
                   src={image}
                   alt={title}
                   fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-near-black/60 via-near-black/20 to-transparent" />

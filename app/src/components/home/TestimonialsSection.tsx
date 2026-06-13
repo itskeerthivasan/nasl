@@ -82,6 +82,7 @@ export function TestimonialsSection() {
                     src={image}
                     alt={name}
                     fill
+                    sizes="40px"
                     className="object-cover"
                   />
                 </div>

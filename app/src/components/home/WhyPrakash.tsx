@@ -69,6 +69,7 @@ export function WhyPrakash() {
                   src="/images/founder-photo.jpg"
                   alt="Prakash Natarajan"
                   fill
+                  sizes="64px"
                   className="object-cover"
                 />
               </div>
