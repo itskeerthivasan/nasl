@@ -10,18 +10,21 @@
 
 ```
 nasl/
-├── planning/                  ← ALL planning documents live here
-│   ├── MASTER_PLAN.md         ← Page content, tech stack, client checklist
-│   ├── DESIGN_STYLE_GUIDE.md  ← Colours, fonts, components, avatar spec
-│   ├── IMAGE_REQUIREMENTS.md  ← All 35+ images with AI prompts + folder map
-│   ├── PROJECT_WORKFLOW.md    ← Git strategy, branching, env vars, structure
-│   ├── SPRINT_PLAN.md         ← Backlog (all IDs), sprint plans, status
-│   ├── SESSION_LOG.md         ← Session history (S001, S002, ...)
-│   └── Natarajan_Website_Requirements.docx  ← Original client requirements
-│
-├── app/                       ← Next.js application code (scaffold in Sprint 1)
-│
-└── CLAUDE.md                  ← This file
+├── CLAUDE.md                              <- read this first every session
+├── .gitignore
+├── planning/                              <- ALL planning docs
+│   ├── MASTER_PLAN.md                     <- Page content, tech stack, client checklist
+│   ├── DESIGN_STYLE_GUIDE.md              <- Colours, fonts, 14 components, avatar spec
+│   ├── IMAGE_REQUIREMENTS.md              <- 35+ images with AI prompts + folder map
+│   ├── PROJECT_WORKFLOW.md                <- Git branching, structure, env vars, deploy
+│   ├── SPRINT_PLAN.md                     <- Full backlog, 5 sprints, priorities
+│   ├── sessions/                          <- One file per session
+│   │   ├── INDEX.md                       <- Session overview table + template
+│   │   ├── S001-2026-06-12.md             <- Closed
+│   │   ├── S002-TBD.md                    <- Next
+│   │   └── S003-TBD.md                    <- Queued
+│   └── Natarajan_Website_Requirements.docx
+└── app/                                   <- Next.js app code (Sprint 1)
 ```
 
 ---
@@ -76,7 +79,7 @@ nasl/
 **Sprint 1 — Setup:** 🔜 Not started (target: week of 16 June 2026)
 
 See `planning/SPRINT_PLAN.md` for full backlog and sprint details.  
-See `planning/SESSION_LOG.md` for session history.
+See `planning/sessions/INDEX.md` for session history.
 
 ---
 
