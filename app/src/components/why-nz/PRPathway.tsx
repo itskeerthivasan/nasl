@@ -61,8 +61,8 @@ export function PRPathway() {
             </div>
 
             <Link
-              href="/contact"
-              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-orange px-7 py-3.5 text-sm font-semibold text-white shadow-[0_4px_14px_rgba(249,115,22,0.4)] transition-all hover:bg-orange-dark"
+              href="/contact-us"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-orange px-7 py-3.5 text-sm font-semibold text-white shadow-cta transition-all hover:bg-orange-dark"
             >
               Discuss Your PR Pathway
               <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">

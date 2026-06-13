@@ -4,6 +4,8 @@ import '../globals.css'
 import { Header } from '@/components/layout/Header'
 import { Footer } from '@/components/layout/Footer'
 import { WhatsAppFloat } from '@/components/layout/WhatsAppFloat'
+import { ThemeScript } from '@/components/dev/ThemeScript'
+import { ThemeSwitcher } from '@/components/dev/ThemeSwitcher'
 
 const poppins = Poppins({
   variable: '--font-poppins',
@@ -28,10 +30,12 @@ export default function FrontendLayout({ children }: { children: React.ReactNode
   return (
     <html lang="en" className={`${poppins.variable} ${inter.variable}`}>
       <body className="min-h-screen font-inter antialiased">
+        <ThemeScript />
         <Header />
         <main id="main">{children}</main>
         <Footer />
         <WhatsAppFloat />
+        <ThemeSwitcher />
       </body>
     </html>
   )

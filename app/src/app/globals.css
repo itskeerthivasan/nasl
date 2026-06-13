@@ -58,3 +58,14 @@ h1, h2, h3, h4, h5, h6 {
 .animate-wa-pulse   { animation: wa-pulse     2s ease-out infinite; }
 .animate-float-slow { animation: float-slow   5s ease-in-out infinite; }
 .animate-float-med  { animation: float-medium 4s ease-in-out 1.5s infinite; }
+
+/* Theme-aware CTA button shadows — follow --color-orange regardless of theme */
+@utility shadow-cta {
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--color-orange) 35%, transparent);
+}
+@utility shadow-cta-lg {
+  box-shadow: 0 6px 24px color-mix(in srgb, var(--color-orange) 40%, transparent);
+}
+@utility shadow-cta-xl {
+  box-shadow: 0 10px 32px color-mix(in srgb, var(--color-orange) 50%, transparent);
+}

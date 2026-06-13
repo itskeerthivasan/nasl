@@ -1,3 +1,5 @@
+import { NZFlag } from '@/components/ui/NZFlag'
+
 const ROWS = [
   {
     feature: 'Post-Study Work Visa',
@@ -80,11 +82,11 @@ export function ComparisonTable() {
               <tr>
                 <th className="bg-navy px-5 py-4 text-left font-poppins font-semibold text-white">Feature</th>
                 <th className="bg-orange px-5 py-4 text-center font-poppins font-semibold text-white">
-                  🇳🇿 New Zealand
+                  <span className="inline-flex items-center gap-1.5"><NZFlag size="sm" /> New Zealand</span>
                 </th>
-                <th className="bg-navy px-5 py-4 text-center font-poppins font-semibold text-white">🇦🇺 Australia</th>
-                <th className="bg-navy px-5 py-4 text-center font-poppins font-semibold text-white">🇬🇧 UK</th>
-                <th className="bg-navy px-5 py-4 text-center font-poppins font-semibold text-white">🇨🇦 Canada</th>
+                <th className="bg-navy px-5 py-4 text-center font-poppins font-semibold text-white">Australia</th>
+                <th className="bg-navy px-5 py-4 text-center font-poppins font-semibold text-white">UK</th>
+                <th className="bg-navy px-5 py-4 text-center font-poppins font-semibold text-white">Canada</th>
               </tr>
             </thead>
             <tbody>
@@ -109,7 +111,7 @@ export function ComparisonTable() {
         {/* Mobile — NZ-focused cards */}
         <div className="mt-8 md:hidden">
           <div className="mb-3 rounded-xl bg-orange px-4 py-2 text-center text-sm font-bold text-white">
-            🇳🇿 How New Zealand compares
+            <span className="inline-flex items-center gap-1.5"><NZFlag size="sm" /> How New Zealand compares</span>
           </div>
           <div className="space-y-3">
             {ROWS.map(({ feature, nz, au }) => (

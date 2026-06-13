@@ -2,10 +2,10 @@ import Link from 'next/link'
 
 const QUICK_LINKS = [
   { label: 'Home', href: '/' },
-  { label: 'Study in NZ', href: '/study-in-nz' },
-  { label: 'Why New Zealand', href: '/why-nz' },
-  { label: 'About Us', href: '/about' },
-  { label: 'Contact Us', href: '/contact' },
+  { label: 'Study in NZ', href: '/study-in-new-zealand' },
+  { label: 'Why New Zealand', href: '/why-new-zealand' },
+  { label: 'About Us', href: '/about-us' },
+  { label: 'Contact Us', href: '/contact-us' },
 ]
 
 const CONTACT_ITEMS = [
@@ -60,7 +60,9 @@ export function Footer() {
             {/* Social icons */}
             <div className="mt-5 flex items-center gap-4">
               <a
-                href="#"
+                href="https://www.youtube.com/@Prakash.Natarajan"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-mid-grey transition-colors hover:text-red-500"
                 aria-label="YouTube channel"
               >

@@ -4,18 +4,45 @@ import { ContactInfo } from '@/components/contact/ContactInfo'
 import { MapEmbed } from '@/components/contact/MapEmbed'
 import type { Metadata } from 'next'
 
+const PAGE_URL = 'https://www.natarajanabroad.co.nz/contact-us'
+
 export const metadata: Metadata = {
   title: 'Contact Prakash Natarajan | Natarajan Abroad Studies',
   description:
-    "Get in touch with Prakash Natarajan for honest, personalised guidance on studying in New Zealand. Send a message, call, or chat on WhatsApp.",
+    'Get in touch with Prakash Natarajan for honest, personalised guidance on studying in New Zealand. Send a message, call, or chat on WhatsApp.',
+  alternates: { canonical: PAGE_URL },
+  openGraph: {
+    title: 'Contact Natarajan Abroad Studies',
+    description:
+      'Free consultation with Prakash Natarajan. Send a message or chat on WhatsApp — response within 24 hours.',
+    url: PAGE_URL,
+    siteName: 'Natarajan Abroad Studies',
+    locale: 'en_NZ',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Contact NASL | Free NZ Study Consultation',
+    description: 'Free consultation — response within 24 hours. WhatsApp or contact form.',
+  },
 }
 
 export default function ContactPage() {
   return (
     <>
       <PageHero
-        title="Contact Us"
+        badge="Get In Touch"
+        title="Let's Start Your"
+        titleHighlight="NZ Journey"
+        subtitle="Free consultation, no pressure. Send a message, book a call, or jump straight to WhatsApp — Prakash responds within 24 hours."
+        stats={[
+          { value: 'Free', label: 'Initial Consultation' },
+          { value: '24 hrs', label: 'Response Guarantee' },
+          { value: 'WhatsApp', label: 'Instant Chat Support' },
+          { value: 'Auckland', label: 'NZ Office' },
+        ]}
         breadcrumbs={[{ label: 'Contact Us' }]}
+        bgImage="/images/hero-contact.png"
       />
 
       {/* Form + Info panel */}

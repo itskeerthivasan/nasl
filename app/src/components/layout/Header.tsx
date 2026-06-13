@@ -6,10 +6,10 @@ import { usePathname } from 'next/navigation'
 
 const NAV_LINKS = [
   { label: 'Home', href: '/' },
-  { label: 'Study in NZ', href: '/study-in-nz' },
-  { label: 'Why NZ', href: '/why-nz' },
-  { label: 'About Us', href: '/about' },
-  { label: 'Contact Us', href: '/contact' },
+  { label: 'Study in NZ', href: '/study-in-new-zealand' },
+  { label: 'Why NZ', href: '/why-new-zealand' },
+  { label: 'About Us', href: '/about-us' },
+  { label: 'Contact Us', href: '/contact-us' },
 ]
 
 export function Header() {
@@ -64,7 +64,7 @@ export function Header() {
 
           {/* Desktop CTA */}
           <Link
-            href="/contact"
+            href="/contact-us"
             className="hidden rounded-lg bg-orange px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-orange-dark md:inline-flex"
           >
             Get Free Advice
@@ -112,7 +112,7 @@ export function Header() {
               )
             })}
             <Link
-              href="/contact"
+              href="/contact-us"
               onClick={() => setMenuOpen(false)}
               className="mt-2 rounded-lg bg-orange px-5 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-orange-dark"
             >
